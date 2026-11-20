@@ -1,0 +1,23 @@
+,coefficient
+InternetService_No,-1.2963723739165425
+Contract_Two year,-0.9395714273328146
+tenure,-0.6970477017150875
+OnlineSecurity_Yes,-0.3656177496588512
+PaymentMethod_Credit card (automatic),-0.29345572830129796
+PaymentMethod_Bank transfer (automatic),-0.29121129959898917
+TechSupport_Yes,-0.2910047574038396
+Contract_One year,-0.2510877813134742
+Dependents_Yes,-0.24201854831376188
+InternetService_DSL,-0.22671071930619716
+PaymentMethod_Mailed check,-0.21498406065380318
+MonthlyCharges,-0.20597387341183124
+OnlineBackup_Yes,-0.07120745593934254
+Partner_Yes,0.023620772072313438
+DeviceProtection_Yes,0.03759595681386164
+PaymentMethod_Electronic check,0.1183512442031559
+SeniorCitizen_Yes,0.1732275442389096
+PaperlessBilling_Yes,0.34417617698812786
+StreamingTV_Yes,0.3645528803423777
+StreamingMovies_Yes,0.3941183730383086
+Contract_Month-to-month,0.5093593642953442
+InternetService_Fiber optic,0.8417832488718003

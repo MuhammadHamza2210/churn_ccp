@@ -1,0 +1,10 @@
+check,finding,verdict
+Shape,"7,043 rows × 21 columns",info
+Fully duplicated rows,0,OK
+Duplicated customerID,0,OK
+Missing values (NaN / None),0,OK
+Blank text hiding as a value (spaces only),{'TotalCharges': 11},FIX
+Text with leading/trailing spaces,{'TotalCharges': 11},FIX
+Same category written in different cases,none,OK
+Number columns stored as text,{'TotalCharges': '99.8% parse as numbers'},FIX
+Flag stored as 0/1 number while other flags are Yes/No,SeniorCitizen,FIX (type)

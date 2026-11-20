@@ -1,0 +1,6 @@
+hypothesis,test,what we see,p-value,effect size
+H1 month-to-month churns more,chi-square,churn 42.7% vs 6.7%,2.3e-204,V = 0.41 (medium)
+H2 churners have lower tenure,Mann-Whitney U,median 10 vs 38 months,5.3e-161,P(churner lower) = 0.74 (large)
+H3 churners pay more per month,Mann-Whitney U,median 80.0 vs 64.4,3.2e-46,P(churner higher) = 0.62 (small)
+H4 no tech support churns more (internet customers),chi-square,churn 41.8% vs 15.2%,3.0e-75,V = 0.28 (small)
+H5 fiber churns more than DSL,chi-square,churn 42.1% vs 18.7%,1.2e-61,V = 0.25 (small)

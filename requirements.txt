@@ -1,0 +1,12 @@
+# Python 3.10 or newer.
+# The notebook was run end to end on these sets of versions and gave the same results (at most a difference in the last digit):
+#   set 1: Python 3.13, pandas 3.0.5, numpy 2.5.3, scikit-learn 1.9.1, scipy 1.18.1, matplotlib 3.11.2
+#   set 2: Python 3.13, pandas 2.2.3, numpy 2.1.3, scikit-learn 1.5.2, scipy 1.14.1, matplotlib 3.9.2
+#   set 3 (final run for the report): Python 3.12.10, pandas 3.0.3, numpy 2.5.0, scikit-learn 1.9.1, scipy 1.18.1, matplotlib 3.11.1
+# The lower bounds below were not tested. scikit-learn 1.2 is needed for OneHotEncoder(sparse_output=...).
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.2
+matplotlib>=3.7
+jupyter

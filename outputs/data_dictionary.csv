@@ -1,0 +1,22 @@
+column,meaning,attribute type,dtype in file,unique values
+customerID,Unique customer ID,ID (not a feature),str,7043
+gender,Female or Male,binary categorical,str,2
+SeniorCitizen,"Senior citizen flag (1 = yes, 0 = no)",binary categorical (stored as number),int64,2
+Partner,Customer has a partner,binary categorical,str,2
+Dependents,Customer has dependents,binary categorical,str,2
+tenure,Months the customer has been with the company,numeric (discrete),int64,73
+PhoneService,Has phone service,binary categorical,str,2
+MultipleLines,Has more than one phone line,nominal categorical (3 levels),str,3
+InternetService,"Internet provider type: DSL, Fiber optic, or none",nominal categorical (3 levels),str,3
+OnlineSecurity,Add-on: online security,nominal categorical (3 levels),str,3
+OnlineBackup,Add-on: online backup,nominal categorical (3 levels),str,3
+DeviceProtection,Add-on: device protection,nominal categorical (3 levels),str,3
+TechSupport,Add-on: tech support,nominal categorical (3 levels),str,3
+StreamingTV,Add-on: streaming TV,nominal categorical (3 levels),str,3
+StreamingMovies,Add-on: streaming movies,nominal categorical (3 levels),str,3
+Contract,"Contract length: month-to-month, one year, two year",ordinal categorical (commitment length),str,3
+PaperlessBilling,Uses paperless billing,binary categorical,str,2
+PaymentMethod,How the customer pays (4 methods),nominal categorical (4 levels),str,4
+MonthlyCharges,Current monthly bill (currency units),numeric (continuous),float64,1585
+TotalCharges,Total billed since joining (currency units),"numeric (continuous), stored as text in the file",str,6531
+Churn,TARGET: did the customer leave? (Yes / No),binary categorical (target),str,2

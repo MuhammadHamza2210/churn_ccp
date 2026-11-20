@@ -1,0 +1,5 @@
+,KNN,Logistic Regression
+Best F1,0.39,0.58
+Cheap offer (cost 10),0.26,0.38
+Costly offer (cost 30),0.66,0.81
+Default 0.5,0.5,0.5

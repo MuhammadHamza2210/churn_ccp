@@ -1,0 +1,11 @@
+segment,churners,recall
+Contract: Month-to-month,329,0.9452887537993921
+Contract: One year,36,0.4444444444444444
+Contract: Two year,9,0.0
+tenure band: 0–12,215,0.9302325581395349
+tenure band: 13–24,60,0.9833333333333333
+tenure band: 25–48,64,0.796875
+tenure band: 49–72,35,0.4857142857142857
+InternetService: DSL,97,0.8350515463917526
+InternetService: Fiber optic,252,0.9325396825396826
+InternetService: No,25,0.44
