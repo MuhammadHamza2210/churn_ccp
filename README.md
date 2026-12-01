@@ -8,6 +8,7 @@ Complex Computing Problem for **Introduction to Data Science (CSC-487)**, BSCS S
 |---|---|
 | Muhammad Hamza | 02-134241-027 |
 | Abdullah | 02-134241-096 |
+| Rahoul Kumar | 02-134241-021 |
 
 **Instructor:** Ms. Soomal Fatima · Bahria University Karachi Campus, Department of Computer Science
 
