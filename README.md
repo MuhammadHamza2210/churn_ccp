@@ -12,6 +12,15 @@ Complex Computing Problem for **Introduction to Data Science (CSC-487)**, BSCS S
 
 **Instructor:** Ms. Soomal Fatima · Bahria University Karachi Campus, Department of Computer Science
 
+## Deliverables
+
+| Item | File |
+|---|---|
+| PDF report (15 pages) | [`report/Report_Muhammad_Hamza_Abdullah.pdf`](report/Report_Muhammad_Hamza_Abdullah.pdf) |
+| Research task: background review | [`report/Research_Task_Muhammad_Hamza_Abdullah.pdf`](report/Research_Task_Muhammad_Hamza_Abdullah.pdf) |
+| Demo video (4 min 40 s, screen recording of the notebook) | [`video/Demo_Video_Telecom_Churn.mp4`](video/Demo_Video_Telecom_Churn.mp4) |
+| Notebook (run with *Restart & Run All*) | [`telco_churn_analysis.ipynb`](telco_churn_analysis.ipynb) |
+
 The notebook audits a telecom churn dataset, explores why customers leave, builds two baseline classifiers
 (Logistic Regression and KNN) and gives a recommendation with its limits.
 
@@ -20,6 +29,8 @@ The notebook audits a telecom churn dataset, explores why customers leave, build
 ```
 churn_ccp/
 ├── telco_churn_analysis.ipynb   <- the whole analysis (run this)
+├── report/                      <- PDF report and research task
+├── video/                       <- demo video
 ├── requirements.txt
 ├── README.md
 ├── data/                        <- the CSV (CC BY 4.0, see below)
