@@ -16,7 +16,7 @@ Complex Computing Problem for **Introduction to Data Science (CSC-487)**, BSCS S
 
 | Item | File |
 |---|---|
-| PDF report (15 pages) | [`report/Report_Muhammad_Hamza_Abdullah.pdf`](report/Report_Muhammad_Hamza_Abdullah.pdf) |
+| PDF report (9 pages) | [`report/Report_Muhammad_Hamza_Abdullah.pdf`](report/Report_Muhammad_Hamza_Abdullah.pdf) |
 | Research task: background review | [`report/Research_Task_Muhammad_Hamza_Abdullah.pdf`](report/Research_Task_Muhammad_Hamza_Abdullah.pdf) |
 | Demo video (4 min 40 s, screen recording of the notebook) | [`video/Demo_Video_Telecom_Churn.mp4`](video/Demo_Video_Telecom_Churn.mp4) |
 | Notebook (run with *Restart & Run All*) | [`telco_churn_analysis.ipynb`](telco_churn_analysis.ipynb) |
