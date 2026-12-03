@@ -96,8 +96,10 @@ Small differences in the last digit are possible with other library versions.
 - Python, Pandas, NumPy, SciPy, Matplotlib and scikit-learn, as allowed by the assignment.
 - No code was copied from tutorials or other repositories.
 - **AI assistant:** Claude (Anthropic, https://claude.ai) was used to search for and retrieve the research sources
-  cited in the report and the research task, and to help with editing and formatting the report, the README and the
-  notebook text. All code was run and all results were checked by the group. Claude is cited as reference [13].
+  cited in the report and the research task, to help refine and extend parts of the notebook (for example the
+  cross-validation comparison in Section 6.6, the per-class report in Section 7.1b and code-quality fixes), and to help
+  edit and format the report, the README and the demo video (audio clean-up and captions). The analysis was designed,
+  run and checked by the group. Claude is cited as reference [13] in the report.
 
 ## 6. Limits
 
