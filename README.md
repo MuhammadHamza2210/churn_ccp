@@ -18,7 +18,7 @@ Complex Computing Problem for **Introduction to Data Science (CSC-487)**, BSCS S
 |---|---|
 | PDF report (10 pages, references on page 10) | [`report/Report_Muhammad_Hamza_Abdullah.pdf`](report/Report_Muhammad_Hamza_Abdullah.pdf) |
 | Research task: background review | [`report/Research_Task_Muhammad_Hamza_Abdullah.pdf`](report/Research_Task_Muhammad_Hamza_Abdullah.pdf) |
-| Demo video (4 min 40 s, screen recording of the notebook) | [`video/Demo_Video_Telecom_Churn.mp4`](video/Demo_Video_Telecom_Churn.mp4) |
+| Demo video (4 min 40 s, narrated screen recording of the notebook) | [`video/Demo_Video_Telecom_Churn.mp4`](video/Demo_Video_Telecom_Churn.mp4) |
 | Notebook (run with *Restart & Run All*) | [`telco_churn_analysis.ipynb`](telco_churn_analysis.ipynb) |
 
 The notebook audits a telecom churn dataset, explores why customers leave, builds two baseline classifiers
